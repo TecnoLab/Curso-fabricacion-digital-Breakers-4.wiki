@@ -22,10 +22,10 @@
 * [Sesión 4: Paso 2D al 3D](https://goo.gl/photos/TqpDgq2me7vvhTG9A)
 * [Sesión 5: Diseño 3D](https://goo.gl/photos/UUqFxLQUafDZNJHR7)
 * [Sesión 6: Electrónica](https://goo.gl/photos/CdqbvHdikYoLritU7)
-* Sesión 7: Proyectos I]()
-* Sesión 8: Electrónica]()
-* Sesión 9: Proyectos II]()
-* Sesión 10: ]()
+* Sesión 7: Proyectos I
+* Sesión 8: Proyectos II
+* Sesión 9: Proyectos III
+* [Sesión 10: Proyectos IV](https://goo.gl/photos/taKfmfgu1Yw2ALwf8)
 
 ## Máquinas y Equipos
 
