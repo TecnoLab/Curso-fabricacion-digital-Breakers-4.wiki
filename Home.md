@@ -16,16 +16,16 @@
 * [Programa Breakers](http://www.fundacionorange.es/fablabs/breakers/), de la **Fundación Orange**
 
 ## Albumes de fotos
-* [Sesión 1: Kick-off]()
-* [Sesión 2: Diseño 2D (I)]()
-* [Sesión 3: Diseño 2D (II)]()
-* [Sesión 4: Paso 2D al 3D]()
-* [Sesión 5: Diseño 3D]()
-* [Sesión 6: Diseño 3D (II)]()
-* [Sesión 7: Proyectos I]()
-* [Sesión 8: Electrónica]()
-* [Sesión 9: Proyectos II]()
-* [Sesión 10: ]()
+* [Sesión 1: Kick-off](https://goo.gl/photos/HBhDkEzsAdBg19Et6)
+* Sesión 2: Diseño 2D (I)]()
+* Sesión 3: Diseño 2D (II)]()
+* Sesión 4: Paso 2D al 3D]()
+* Sesión 5: Diseño 3D]()
+* Sesión 6: Diseño 3D (II)]()
+* Sesión 7: Proyectos I]()
+* Sesión 8: Electrónica]()
+* Sesión 9: Proyectos II]()
+* Sesión 10: ]()
 
 ## Máquinas y Equipos
 
