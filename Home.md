@@ -17,9 +17,9 @@
 
 ## Albumes de fotos
 * [Sesión 1: Kick-off](https://goo.gl/photos/HBhDkEzsAdBg19Et6)
-* Sesión 2: Diseño 2D (I)](https://goo.gl/photos/iCWTwkUj7hPahNJn9)
-* Sesión 3: Diseño 2D (II)](https://goo.gl/photos/3qRiT8fe86rgK7p4A)
-* Sesión 4: Paso 2D al 3D]()
+* [Sesión 2: Diseño 2D (I)](https://goo.gl/photos/iCWTwkUj7hPahNJn9)
+* [Sesión 3: Diseño 2D (II)](https://goo.gl/photos/3qRiT8fe86rgK7p4A)
+* [Sesión 4: Paso 2D al 3D](https://goo.gl/photos/TqpDgq2me7vvhTG9A)
 * Sesión 5: Diseño 3D]()
 * Sesión 6: Diseño 3D (II)]()
 * Sesión 7: Proyectos I]()
